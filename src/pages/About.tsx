@@ -1,8 +1,6 @@
-const baseUrl = import.meta.env.BASE_URL;
-
-import bulletIcon from "../../public/assets/images/icon-bullet-point.svg";
-
 export default function About() {
+  const baseUrl = import.meta.env.BASE_URL;
+  const bulletIcon = baseUrl + "/assets/images/icon-bullet-point.svg";
   return (
     <main className="grid grid-cols-1 justify-center justify-items-center gap-22 px-8 py-12">
       <div className="flex flex-col xl:flex-row justify-between items-center gap-4 max-w-360 w-full relative">
@@ -55,7 +53,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Cut through the noise.</b>
             <p className="text-preset-6  text-gray-700">
@@ -70,7 +68,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Empower home kitchens.</b>
             <p className="text-preset-6 text-gray-700">
@@ -84,7 +82,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Make healthy look good.</b>
             <p className="text-preset-6  text-gray-700">
@@ -109,7 +107,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4"> Whole ingredients first. </b>
             <p className="text-preset-6  text-gray-700">
@@ -122,7 +120,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Flavor without compromise.</b>
             <p className="text-preset-6 text-gray-700">
@@ -135,7 +133,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Respect for time.</b>
             <p className="text-preset-6  text-gray-700">
@@ -148,7 +146,7 @@ export default function About() {
               src={bulletIcon}
               alt=""
               aria-hidden="true"
-              className="absolute -top-1 -left-10"
+              className="absolute top-0 -left-10"
             />
             <b className="text-preset-4">Sustainable choices. </b>
             <p className="text-preset-6  text-gray-700">
