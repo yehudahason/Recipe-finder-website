@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 const baseUrl = import.meta.env.BASE_URL;
 
 export default function Home() {
@@ -23,21 +24,25 @@ export default function Home() {
           Discover eight quick, whole-food recipes that you can cook tonight —no
           processed junk, no guesswork.
         </p>
-        <a
-          href=""
-          className=" p-4 bg-green-950 rounded-xl text-white text-preset-5 lg:self-center self-start"
+        <Link
+          to="/recipes"
+          className=" p-4 bg-green-950 rounded-xl
+        text-white
+        text-preset-5
+        z-10
+        "
         >
           Start exploring{" "}
-        </a>
+        </Link>
       </div>
       <div className="xl:h-132.5 xl:w-298 w-full  rounded-2xl overflow-hidden">
         <img
           src={`${baseUrl}/assets/images/image-home-hero-small.webp`}
-          alt=""
+          alt="hero"
           className="w-full h-full object-cover"
         />
       </div>
-      <h2 className="text-preset-2 text-green-950 lg:text-center text-left w-full">
+      <h2 className="sm:text-preset-2 text-preset-3 text-green-950 lg:text-center text-left w-full">
         What you'll get
       </h2>
 
@@ -50,7 +55,7 @@ export default function Home() {
         <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
             src={`${baseUrl}/assets/images/icon-whole-food-recipes.svg`}
-            alt=""
+            alt="Whole-food recipes"
             className="bg-white w-12 h-12 py-1 px-3 rounded"
           />
           <h3 className="text-preset-3">Whole-food recipes </h3>
@@ -61,7 +66,7 @@ export default function Home() {
         <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
             src={`${baseUrl}/assets/images/icon-minimum-fuss.svg`}
-            alt=""
+            alt="Minimum fuss"
             className="bg-white p-1 w-12 h-12 rounded"
           />
           <h3 className="text-preset-3">Minimum fuss</h3>
@@ -74,7 +79,7 @@ export default function Home() {
         <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
             src={`${baseUrl}/assets/images/icon-search-in-seconds.svg`}
-            alt=""
+            alt="search"
             className="bg-white p-1 
             w-12 h-12 rounded"
           />
@@ -91,10 +96,12 @@ export default function Home() {
           className="xl:w-1/2
         xl:max-w-[500px]: xl:px-6 flex flex-col gap-4"
         >
-          <h2 className="text-preset-2 text-green-950">Built for real life</h2>
+          <h2 className="sm:text-preset-2 text-preset-3 text-green-950">
+            Built for real life
+          </h2>
           <p className="text-preset-6  text-gray-700 xl:max-w-137.5">
             {" "}
-            Cooking shouldn't be complicated. These recipes come in under
+            Cooking shouldn't be complicated. These recipes come in under{" "}
             <span
               className="relative
             inline-block
@@ -102,7 +109,7 @@ export default function Home() {
             >
               30 minutes
               <span className="absolute left-0 bottom-1 w-full h-4 bg-orange-400 rounded -z-10 shadow"></span>
-            </span>
+            </span>{" "}
             of active time, fit busy schedules, and taste good enough to repeat.
           </p>
           <p className="text-preset-6  text-gray-700 xl:max-w-137.5">
@@ -114,6 +121,7 @@ export default function Home() {
           src={`${baseUrl}/assets/images/image-home-real-life-large.webp`}
           className="xl:w-175
           rounded w-full h-full object-cover"
+          alt="real life"
         />
       </div>
       <div
@@ -129,7 +137,7 @@ export default function Home() {
       >
         <img
           src={`${baseUrl}/assets/images/pattern-fork.svg`}
-          alt=""
+          alt="fork"
           className="absolute -left-17 bottom-0
           z-0
           lg:block hidden
@@ -137,7 +145,7 @@ export default function Home() {
         />
         <img
           src={`${baseUrl}/assets/images/pattern-knife.svg`}
-          alt=""
+          alt="knife"
           className="absolute -right-17 top-5
           lg:block hidden
           z-0"
@@ -157,8 +165,8 @@ export default function Home() {
           {" "}
           Hit the button, pick a recipe, and get dinner on the table—fast.
         </p>
-        <a
-          href=""
+        <Link
+          to="/recipes"
           className=" p-4 bg-green-950 rounded-xl
         text-white
         text-preset-5
@@ -166,7 +174,7 @@ export default function Home() {
         "
         >
           Browse recipes
-        </a>
+        </Link>
       </div>
     </main>
   );
