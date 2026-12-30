@@ -15,7 +15,7 @@
 }
 
 @theme {
-  --breakpoint-xs: 54rem; /* 480px */
+  --breakpoint-xs: 54rem;
 }
 @layer components {
   .text-preset-1 {
@@ -110,5 +110,76 @@ body {
 @media (max-width: 767px) {
   body {
     background-position: 50% 20%;
+  }
+}
+
+/* Keep keyboard focus distinct on both light and dark controls. */
+:focus-visible {
+  outline: 3px solid #163f30;
+  outline-offset: 4px;
+}
+
+.attribution a:focus-visible {
+  outline-color: currentColor;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 50;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  color: #163f30;
+  border-radius: 0.5rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+#main-content:focus-visible {
+  outline-offset: -3px;
+}
+
+.recipe-filter {
+  border-color: #767c77;
+}
+
+.recipe-filter::placeholder {
+  color: #59636b;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .logo img {
+    forced-color-adjust: none;
+    background-color: white;
+  }
+
+  button,
+  select,
+  input[type="search"],
+  .recipe-action {
+    border: 1px solid ButtonText;
+  }
+
+  a[aria-current="page"] {
+    text-decoration: underline;
+  }
+
+  :focus-visible {
+    outline-color: Highlight;
   }
 }

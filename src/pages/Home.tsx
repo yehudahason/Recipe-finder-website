@@ -1,9 +1,14 @@
-import { Link } from "react-router";
-const baseUrl = import.meta.env.BASE_URL;
+import { Link } from "react-router-dom";
+import RecipeCallToAction from "../components/RecipeCallToAction";
+import { assetUrl } from "../utils/assets";
 
 export default function Home() {
   return (
-    <main className="grid grid-cols-1 justify-center justify-items-center gap-16 px-8">
+    <main
+      id="main-content"
+      tabIndex={-1}
+      className="grid grid-cols-1 justify-center justify-items-center gap-16 px-8"
+    >
       <div
         className="mt-12 flex flex-col items-center gap-6
       justify-center
@@ -37,8 +42,8 @@ export default function Home() {
       </div>
       <div className="xl:h-132.5 xl:w-298 w-full  rounded-2xl overflow-hidden">
         <img
-          src={`${baseUrl}/assets/images/image-home-hero-small.webp`}
-          alt="hero"
+          src={assetUrl("assets/images/image-home-hero-small.webp")}
+          alt="A woman slicing vegetables in a bright kitchen"
           className="w-full h-full object-cover"
         />
       </div>
@@ -52,21 +57,21 @@ export default function Home() {
       max-w-360
       "
       >
-        <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
+        <div className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
-            src={`${baseUrl}/assets/images/icon-whole-food-recipes.svg`}
-            alt="Whole-food recipes"
+            src={assetUrl("assets/images/icon-whole-food-recipes.svg")}
+            alt=""
             className="bg-white w-12 h-12 py-1 px-3 rounded"
           />
           <h3 className="text-preset-3">Whole-food recipes </h3>
           <p className="text-preset-6  text-gray-700">
             Each dish uses everyday, unprocessed ingredients.
           </p>
-        </span>
-        <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
+        </div>
+        <div className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
-            src={`${baseUrl}/assets/images/icon-minimum-fuss.svg`}
-            alt="Minimum fuss"
+            src={assetUrl("assets/images/icon-minimum-fuss.svg")}
+            alt=""
             className="bg-white p-1 w-12 h-12 rounded"
           />
           <h3 className="text-preset-3">Minimum fuss</h3>
@@ -74,12 +79,12 @@ export default function Home() {
           <p className="text-preset-6  text-gray-700">
             All recipes are designed to make eating healthy quick and easy.
           </p>
-        </span>
+        </div>
 
-        <span className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
+        <div className="lg:max-w-92.5 pr-4 flex flex-col gap-4">
           <img
-            src={`${baseUrl}/assets/images/icon-search-in-seconds.svg`}
-            alt="search"
+            src={assetUrl("assets/images/icon-search-in-seconds.svg")}
+            alt=""
             className="bg-white p-1 
             w-12 h-12 rounded"
           />
@@ -88,13 +93,13 @@ export default function Home() {
             Filter by name or ingredient and jump straight to the recipe you
             need.
           </p>
-        </span>
+        </div>
       </div>
 
       <div className="flex flex-col xl:flex-row justify-between items-center gap-4 max-w-360 w-full">
-        <span
+        <div
           className="xl:w-1/2
-        xl:max-w-[500px]: xl:px-6 flex flex-col gap-4"
+        xl:px-6 flex flex-col gap-4"
         >
           <h2 className="sm:text-preset-2 text-preset-3 text-green-950">
             Built for real life
@@ -116,66 +121,15 @@ export default function Home() {
             Whether you're new to the kitchen or just need fresh ideas, we've
             got you covered.
           </p>
-        </span>
+        </div>
         <img
-          src={`${baseUrl}/assets/images/image-home-real-life-large.webp`}
+          src={assetUrl("assets/images/image-home-real-life-large.webp")}
           className="xl:w-175
           rounded w-full h-full object-cover"
-          alt="real life"
+          alt="A cook chopping leafy greens on a cutting board"
         />
       </div>
-      <div
-        className="flex flex-col justify-center items-center
-        relative
-        w-full max-w-360
-        ne-200 rounded-2xl
-        h-100
-        overflow-hidden
-        gap-6
-        p-4
-      "
-      >
-        <img
-          src={`${baseUrl}/assets/images/pattern-fork.svg`}
-          alt="fork"
-          className="absolute -left-17 bottom-0
-          z-0
-          lg:block hidden
-          "
-        />
-        <img
-          src={`${baseUrl}/assets/images/pattern-knife.svg`}
-          alt="knife"
-          className="absolute -right-17 top-5
-          lg:block hidden
-          z-0"
-        />
-        <h2
-          className="sm:text-preset-2 
-          text-preset-3
-          text-green-950 text-center
-        z-10"
-        >
-          Ready to cook smarter?
-        </h2>
-        <p
-          className="text-preset-6  text-gray-700
-        z-10 text-center"
-        >
-          {" "}
-          Hit the button, pick a recipe, and get dinner on the table—fast.
-        </p>
-        <Link
-          to="/recipes"
-          className=" p-4 bg-green-950 rounded-xl
-        text-white
-        text-preset-5
-        z-10
-        "
-        >
-          Browse recipes
-        </Link>
-      </div>
+      <RecipeCallToAction />
     </main>
   );
 }

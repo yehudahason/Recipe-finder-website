@@ -1,14 +1,18 @@
-import { Link } from "react-router";
+import RecipeCallToAction from "../components/RecipeCallToAction";
+import { assetUrl } from "../utils/assets";
 
 export default function About() {
-  const baseUrl = import.meta.env.BASE_URL;
-  const bulletIcon = baseUrl + "/assets/images/icon-bullet-point.svg";
+  const bulletIcon = assetUrl("assets/images/icon-bullet-point.svg");
   return (
-    <main className="grid grid-cols-1 justify-center justify-items-center gap-22 px-8 py-12">
+    <main
+      id="main-content"
+      tabIndex={-1}
+      className="grid grid-cols-1 justify-center justify-items-center gap-22 px-8 py-12"
+    >
       <div className="flex flex-col xl:flex-row justify-between items-center gap-4 max-w-360 w-full relative">
-        <span
+        <div
           className="xl:w-1/2
-                xl:max-w-[500px]: xl:px-6 flex flex-col gap-4"
+                xl:px-6 flex flex-col gap-4"
         >
           <span
             className="bg-orange-400 p-1 rounded-xl text-preset-4
@@ -16,9 +20,9 @@ export default function About() {
           >
             Our mission
           </span>
-          <h2 className="lg:text-preset-2 text-preset-3 text-green-950">
+          <h1 className="lg:text-preset-2 text-preset-3 text-green-950">
             Help more people cook nourishing meals, more often.
-          </h2>
+          </h1>
           <p className="text-preset-6  text-gray-700 xl:max-w-137.5">
             Healthy Recipe Finder was created to prove that healthy eating can
             be convenient, affordable, and genuinely delicious.
@@ -28,18 +32,18 @@ export default function About() {
             equipment, no ultra-processed shortcuts—just honest ingredients and
             straightforward steps.
           </p>
-        </span>
+        </div>
         <img
-          src={`${baseUrl}/assets/images/image-about-our-mission-large.webp`}
-          alt="our mission"
+          src={assetUrl("assets/images/image-about-our-mission-large.webp")}
+          alt="A woman preparing carrots in her kitchen"
           className="xl:w-155
                   rounded-xl lg:w-3/4 md:w-8/9  w-full h-full object-cover"
         />
         <img
-          src={`${baseUrl}/assets/images/pattern-squiggle-2.svg`}
+          src={assetUrl("assets/images/pattern-squiggle-2.svg")}
           className="lg:block hidden w-26
-                  absolute object-cover top-1/2 -right-9"
-          alt="squiggle"
+                  absolute object-cover top-1/2 -right-8"
+          alt=""
         />
       </div>
       <div
@@ -51,7 +55,7 @@ export default function About() {
         <h2 className="lg:text-preset-2 text-preset-3 text-green-950">
           Why we exist
         </h2>
-        <ul className=" flex flex-col gap-4" aria-label="list">
+        <ul className=" flex flex-col gap-4" role="list">
           <li className="relative flex flex-col gap-4">
             <img
               src={bulletIcon}
@@ -59,7 +63,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Cut through the noise.</b>
+            <h3 className="text-preset-4">Cut through the noise.</h3>
             <p className="text-preset-6  text-gray-700">
               The internet is bursting with recipes, yet most busy cooks still
               default to take-away or packaged foods. We curate a tight
@@ -74,7 +78,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Empower home kitchens.</b>
+            <h3 className="text-preset-4">Empower home kitchens.</h3>
             <p className="text-preset-6 text-gray-700">
               When you control what goes into your meals, you control how you
               feel. Every recipe is built around unrefined ingredients and ready
@@ -88,7 +92,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Make healthy look good.</b>
+            <h3 className="text-preset-4">Make healthy look good.</h3>
             <p className="text-preset-6  text-gray-700">
               High-resolution imagery shows you exactly what success looks
               like—because we eat with our eyes first, and confidence matters.
@@ -105,7 +109,7 @@ export default function About() {
         <h2 className="lg:text-preset-2 text-preset-3 text-green-950">
           Our food philosophy
         </h2>
-        <ul className=" flex flex-col gap-4" aria-label="list">
+        <ul className=" flex flex-col gap-4" role="list">
           <li className="relative flex flex-col gap-4">
             <img
               src={bulletIcon}
@@ -113,7 +117,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4"> Whole ingredients first. </b>
+            <h3 className="text-preset-4"> Whole ingredients first. </h3>
             <p className="text-preset-6  text-gray-700">
               Fresh produce, grains, legumes, herbs, and quality fats form the
               backbone of every recipe.
@@ -126,7 +130,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Flavor without compromise.</b>
+            <h3 className="text-preset-4">Flavor without compromise.</h3>
             <p className="text-preset-6 text-gray-700">
               Spices, citrus, and natural sweetness replace excess salt, sugar,
               and additives.
@@ -139,7 +143,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Respect for time.</b>
+            <h3 className="text-preset-4">Respect for time.</h3>
             <p className="text-preset-6  text-gray-700">
               Weeknight meals should slot into real schedules; weekend cooking
               can be leisurely but never wasteful.
@@ -152,7 +156,7 @@ export default function About() {
               aria-hidden="true"
               className="absolute top-0 -left-10"
             />
-            <b className="text-preset-4">Sustainable choices. </b>
+            <h3 className="text-preset-4">Sustainable choices. </h3>
             <p className="text-preset-6  text-gray-700">
               Short ingredient lists cut down on food waste and carbon
               footprint, while plant-forward dishes keep things planet-friendly.
@@ -161,7 +165,7 @@ export default function About() {
         </ul>
       </div>
       <div className="flex flex-col xl:flex-row justify-between items-center gap-8 max-w-360 w-full relative">
-        <span
+        <div
           className="
                 xl:max-w-150 xl:px-6 flex flex-col gap-4"
         >
@@ -174,7 +178,7 @@ export default function About() {
           </p>
           <ul
             className="list-disc xl:max-w-100 pl-5 text-preset-6  text-gray-700"
-            aria-label="list"
+            role="list"
           >
             <li>Encourage family dinners and social cooking. </li>
             <li>Reduce reliance on single-use packaging and delivery waste.</li>
@@ -183,66 +187,17 @@ export default function About() {
               Spark curiosity about seasonal produce and local agriculture.
             </li>
           </ul>
-        </span>
+        </div>
         <img
-          src={`${baseUrl}/assets/images/image-about-beyond-the-plate-large.webp`}
+          src={assetUrl(
+            "assets/images/image-about-beyond-the-plate-large.webp",
+          )}
           className="xl:h-100 xl:w-187.5 lg:w-3/4
                   rounded-xl md:w-8/9 w-full h-full object-cover"
-          alt="about-beyond-the-plate"
+          alt="A family smiling and holding fresh vegetables"
         />
       </div>
-      <div
-        className="flex flex-col justify-center items-center
-              relative
-              w-full max-w-360
-              ne-200 rounded-2xl
-              h-100
-              overflow-hidden
-              gap-6
-              p-4
-            "
-      >
-        <img
-          src={`${baseUrl}/assets/images/pattern-fork.svg`}
-          alt="fork"
-          className="absolute -left-17 bottom-0
-                z-0
-                lg:block hidden
-                "
-        />
-        <img
-          src={`${baseUrl}/assets/images/pattern-knife.svg`}
-          alt="knife"
-          className="absolute -right-17 top-5
-                lg:block hidden
-                z-0"
-        />
-        <h2
-          className="sm:text-preset-2 
-                text-preset-3
-                text-green-950 text-center
-              z-10"
-        >
-          Ready to cook smarter?
-        </h2>
-        <p
-          className="text-preset-6  text-gray-700
-              z-10 text-center"
-        >
-          {" "}
-          Hit the button, pick a recipe, and get dinner on the table—fast.
-        </p>
-        <Link
-          to="/recipes"
-          className=" p-4 bg-green-950 rounded-xl
-        text-white
-        text-preset-5
-        z-10
-        "
-        >
-          Browse recipes
-        </Link>
-      </div>
+      <RecipeCallToAction />
     </main>
   );
 }

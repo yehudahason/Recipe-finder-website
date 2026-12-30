@@ -2,40 +2,34 @@
   font-size: 0.9rem;
   text-align: center;
   padding: 1rem;
-
-  color: burlywood;
+  color: #805329;
 }
 
-/* Links */
 .attribution a {
   margin: 0 0.25rem;
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
   font-weight: 600;
-  color: rgb(230, 82, 28);
-  transition:
-    color 0.2s ease,
-    opacity 0.2s ease;
+  color: #ad4017;
 }
 
 .attribution a:hover {
-  opacity: 0.8;
-  text-decoration: underline;
+  color: #805329;
 }
 
-/* Separator dot */
 .separator {
   margin: 0 0.5rem;
   opacity: 0.6;
 }
 
-/* Dark mode support */
 @media (prefers-color-scheme: dark) {
   .attribution {
     background-color: #111827;
     color: #e5e7eb;
   }
 
-  .attribution a {
+  .attribution a,
+  .attribution a:hover {
     color: #60a5fa;
   }
 
