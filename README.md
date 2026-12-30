@@ -137,7 +137,4 @@ To deploy to the `gh-pages` branch, run `npm run deploy`.
 
 ## Author
 
-- GitHub - [@yehudahason](https://github.com/yehudahason)
-- Frontend Mentor - [@yehudahason](https://www.frontendmentor.io/profile/yehudahason)
-
-Coded by **Yehuda Hason**.
+Coded by [Yehuda Hason](https://github.com/yehudahason).
